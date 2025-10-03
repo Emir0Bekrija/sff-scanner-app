@@ -1,0 +1,71 @@
+/* Make the header fill the top edge-to-edge */
+.header {
+  width: 100vw;
+  background-color: #1e1e24;
+  color: white;
+  padding: 1rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* First row: logo and title */
+.top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Logo image */
+.logo {
+  height: 30px;
+}
+
+/* Text: Sarajevo Film Festival */
+.title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Navigation row */
+.nav {
+  display: flex;
+  gap: 1.2rem;
+  margin-left: 2.5rem;
+}
+
+.nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav a.active {
+  border-bottom-color: white;
+  color: white;
+}
+
+/* Right side (Welcome + Logout) */
+.right {
+  position: absolute;
+  top: 1rem;
+  right: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+button {
+  background-color: #e74c3c;
+  border: none;
+  padding: 4px 10px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}

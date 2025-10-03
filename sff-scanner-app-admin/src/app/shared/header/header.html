@@ -1,0 +1,19 @@
+<header class="header">
+  <div class="top">
+      <img src="../../../assets/logo.png" alt="Logo" style="height: 40px;" />
+    <span class="title">Sarajevo Film Festival</span>
+  </div>
+  <nav class="nav">
+    <a routerLink="/AuthUsers" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">AuthUsers</a>
+    <a routerLink="/guests" routerLinkActive="active">Users</a>
+    <a  routerLink="/events" routerLinkActive="active">Events</a>
+    <a  routerLink="/badges" routerLinkActive="active">Badges</a>
+    <a  routerLink="/settings" routerLinkActive="active">Settings</a>
+    <a  routerLink="/import/export" routerLinkActive="active">Import/Export</a>
+
+  </nav>
+  <div class="right">
+    <span>Welcome{{ firstName }}</span>
+    <button (click)="logout()">Logout</button>
+  </div>
+</header>
